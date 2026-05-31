@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>IT Encyklopedie</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/stylesheet.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+
+        <a class="navbar-brand" href="index.html">
+            IT Encyklopedie
+        </a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="pages/procesor.html">Procesor</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="pages/ram.html">RAM</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="pages/ssd.html">SSD</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="pages/gpu.html">GPU</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="pages/sit.html">Síť</a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+</nav>
+
+<div class="container mt-5">
+
+    <h1 class="text-center mb-4">
+        Vítejte v IT Encyklopedii
+    </h1>
+
+    <p class="lead text-center">
+        Tato encyklopedie obsahuje základní pojmy z oblasti informačních technologií.
+        Pomocí vyhledávání můžete rychle najít požadovaný pojem.
+    </p>
+
+    <div class="row justify-content-center">
+
+        <div class="col-md-6">
+
+            <input
+                type="text"
+                id="searchInput"
+                class="form-control"
+                placeholder="Vyhledej pojem..."
+                onkeyup="searchTerm()">
+
+        </div>
+
+    </div>
+
+    <div class="mt-4 text-center">
+
+        <ul id="searchList" class="list-group">
+
+            <li class="list-group-item">
+                <a href="pages/procesor.html">Procesor</a>
+            </li>
+
+            <li class="list-group-item">
+                <a href="pages/ram.html">RAM</a>
+            </li>
+
+            <li class="list-group-item">
+                <a href="pages/ssd.html">SSD</a>
+            </li>
+
+            <li class="list-group-item">
+                <a href="pages/gpu.html">Grafická karta</a>
+            </li>
+
+            <li class="list-group-item">
+                <a href="pages/sit.html">Počítačová síť</a>
+            </li>
+
+        </ul>
+
+    </div>
+
+</div>
+
+<script src="../js/script.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
